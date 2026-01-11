@@ -92,10 +92,7 @@ mvn spring-boot:run
   - Username: `manager`
   - Password: `123456`
 
-### 2. **Swagger API Documentation**
-- Truy cập tài liệu API tại: `http://localhost:8080/swagger-ui.html`.
-
-### 3. **Thư mục upload**
+### 2. **Thư mục upload**
 - Các avatar được lưu trong thư mục: `uploads/avatars`.
 
 ---
